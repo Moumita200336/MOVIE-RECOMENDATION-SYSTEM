@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recommended Movies</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            MOVIX<span>Pedia</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">Animation</a></li>
+        </ul>
+
+        <div class="auth-btns">
+            <button class="login-btn">Log In</button>
+            <button class="signup-btn">Sign Up</button>
+        </div>
+
+    </nav>
+
+
+    <!-- Recommended Movies -->
+
+    <section class="recommend-section">
+
+        <h1 class="heading">
+            Recommended Movies
+        </h1>
+
+        <div class="movies">
+
+            {% for movie in results %}
+
+            <div class="card">
+
+                <div class="poster">
+
+                    <img src="{{ movie.poster }}" alt="{{ movie.title }}">
+
+                    <div class="match-box">
+                        {{ movie.match_percent }}% Match
+                    </div>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h2>{{ movie.title }}</h2>
+
+                    <p class="rating">
+                        Rating : {{ movie.rating }}/10
+                    </p>
+
+                    <p class="genres">
+                        {{ movie.genres }}
+                    </p>
+
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+</body>
+</html>

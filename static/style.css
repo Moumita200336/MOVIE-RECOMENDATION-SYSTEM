@@ -1,0 +1,401 @@
+/* =========================================================
+   GLOBAL CSS
+========================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(rgba(0,0,0,0.80), rgba(0,0,0,0.88)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1974&auto=format&fit=crop");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:white;
+    min-height:100vh;
+}
+
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+.navbar{
+
+    width:100%;
+    padding:22px 60px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+
+    font-size:38px;
+    font-weight:700;
+    letter-spacing:3px;
+}
+
+.logo span{
+    color:#ff6b4a;
+}
+
+.nav-links{
+
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.nav-links a{
+
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#ff6b4a;
+}
+
+.auth-btns{
+
+    display:flex;
+    gap:15px;
+}
+
+.login-btn{
+
+    background:none;
+    border:none;
+
+    color:white;
+    font-size:15px;
+
+    cursor:pointer;
+}
+
+.signup-btn{
+
+    border:none;
+
+    background:#ff6b4a;
+
+    padding:12px 22px;
+
+    border-radius:30px;
+
+    color:white;
+    font-weight:600;
+
+    cursor:pointer;
+}
+
+
+/* =========================================================
+   HOME PAGE
+========================================================= */
+
+.hero{
+
+    width:100%;
+    height:85vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:20px;
+}
+
+.hero h1{
+
+    font-size:75px;
+    line-height:90px;
+
+    margin-bottom:20px;
+}
+
+.hero p{
+
+    font-size:18px;
+
+    color:#d9d9d9;
+
+    margin-bottom:40px;
+}
+
+
+/* =========================================================
+   SEARCH BOX
+========================================================= */
+
+.search-box{
+
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.search-box input{
+
+    width:520px;
+
+    padding:18px 25px;
+
+    border:none;
+    outline:none;
+
+    border-radius:40px;
+
+    background:rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(8px);
+
+    color:white;
+
+    font-size:16px;
+}
+
+.search-box input::placeholder{
+    color:#dcdcdc;
+}
+
+.search-box button{
+
+    padding:18px 38px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:
+    linear-gradient(to right,#ff512f,#ff9966);
+
+    color:white;
+
+    font-size:16px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.search-box button:hover{
+
+    transform:scale(1.05);
+}
+
+
+/* =========================================================
+   RECOMMEND PAGE
+========================================================= */
+
+.recommend-section{
+
+    width:100%;
+
+    padding:20px 60px 60px;
+}
+
+.heading{
+
+    font-size:48px;
+
+    margin-bottom:35px;
+}
+
+
+/* =========================================================
+   MOVIE GRID
+========================================================= */
+
+.movies{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+
+    gap:30px;
+
+    justify-items: stretch;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.card{
+
+    background:rgba(255,255,255,0.06);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    backdrop-filter:blur(10px);
+
+    transition:0.4s;
+
+    border:2px solid rgba(255, 107, 74, 0.5);
+
+    box-shadow:0 8px 32px rgba(255, 107, 74, 0.2);
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+}
+
+
+/* =========================================================
+   POSTER
+========================================================= */
+
+.poster{
+
+    position:relative;
+
+    width:100%;
+    height:340px;
+}
+
+.poster img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+
+/* =========================================================
+   MATCH BOX
+========================================================= */
+
+.match-box{
+
+    position:absolute;
+
+    top:15px;
+    right:15px;
+
+    background:#1db954;
+
+    color:white;
+
+    padding:8px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+    font-weight:600;
+}
+
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+.card-content{
+
+    padding:20px;
+}
+
+.card-content h2{
+
+    font-size:24px;
+
+    margin-bottom:12px;
+}
+
+.rating{
+
+    color:#ffd369;
+
+    margin-bottom:10px;
+
+    font-size:16px;
+}
+
+.genres{
+
+    color:#d3d3d3;
+
+    line-height:25px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width:900px){
+
+    .navbar{
+
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .hero h1{
+
+        font-size:50px;
+        line-height:65px;
+    }
+
+    .search-box{
+
+        flex-direction:column;
+    }
+
+    .search-box input{
+
+        width:90%;
+    }
+
+    .heading{
+
+        font-size:38px;
+    }
+}
+
+@media(max-width:600px){
+
+    .navbar{
+
+        padding:20px;
+    }
+
+    .recommend-section{
+
+        padding:20px;
+    }
+
+    .movies{
+
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+
+        font-size:38px;
+        line-height:52px;
+    }
+}

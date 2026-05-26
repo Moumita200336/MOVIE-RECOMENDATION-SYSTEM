@@ -1,0 +1,1 @@
+TMDB_API_KEY = "2a6568ad94acf2571bd9c2a8d9cfc0d4"

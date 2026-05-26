@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovixPedia</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            MOVIX<span>Pedia</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">Series</a></li>
+            <li><a href="#">Animation</a></li>
+            <li><a href="#">Genres</a></li>
+        </ul>
+
+        <div class="auth-btns">
+            <button class="login-btn">Log In</button>
+            <button class="signup-btn">Sign Up</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>
+            Find your next watch on the <br>
+            big screen
+        </h1>
+
+        <p>
+            Search any movie and get recommendations for similar titles instantly.
+        </p>
+
+        <!-- Search Box -->
+        <form action="/recommend" method="post" class="search-box">
+
+            <input
+                type="text"
+                name="movie"
+                placeholder="Search your movie..."
+                required
+            >
+
+            <button type="submit">
+                Recommend
+            </button>
+
+        </form>
+
+    </section>
+
+</body>
+</html>
