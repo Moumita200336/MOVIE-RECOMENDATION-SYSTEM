@@ -19,18 +19,6 @@ Flask, with a responsive design for a smooth user experience.
  Python
  Flask
 
-## Project Structure
-
-text
-MovixPedia/
-│
-├── app.py
-├── templates/
-│   ├── index.html
-│   └── recommend.html
-│
-└── static/
-    └── style.css
 
 
 ## How to Run
